@@ -1,0 +1,28 @@
+# Environment & Secrets
+.env
+*.env
+
+# Storage & Indices
+storage/*
+!storage/.gitkeep
+data/policies/*
+!data/policies/.gitkeep
+
+# Python Cache & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
